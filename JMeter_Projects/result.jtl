@@ -1,0 +1,66 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784164196653,12611,TC_1,200,"Number of samples in transaction : 31, number of failing samples : 0",Thread Group 1-1,,true,,1738527,21216,1,1,null,0,175,1258
+1784164196800,892,/api/browser/edge/navigate/3-2,200,OK,Thread Group 1-1,text,true,,1133,2487,1,1,https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3,892,0,775
+1784164197696,479,/index.html-1,200,OK,Thread Group 1-1,text,true,,4816,753,1,1,https://www.demoblaze.com/index.html,476,0,175
+1784164198176,706,/node_modules/video.js/dist/video-js.min.css-4,200,OK,Thread Group 1-1,text,true,,12351,619,1,1,https://www.demoblaze.com/node_modules/video.js/dist/video-js.min.css,695,0,0
+1784164198883,718,/node_modules/bootstrap/dist/css/bootstrap.min.css-3,200,OK,Thread Group 1-1,text,true,,28594,625,1,1,https://www.demoblaze.com/node_modules/bootstrap/dist/css/bootstrap.min.css,683,0,0
+1784164199601,408,/css/latostyle.css-6,200,OK,Thread Group 1-1,text,true,,865,593,1,1,https://www.demoblaze.com/css/latostyle.css,407,0,0
+1784164200010,89,/imgs/front.jpg-8,200,OK,Thread Group 1-1,bin,true,,24949,636,1,1,https://www.demoblaze.com/imgs/front.jpg,78,0,0
+1784164200100,393,/node_modules/jquery/dist/jquery.min.js-7,200,OK,Thread Group 1-1,text,true,,36195,600,1,1,https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js,381,0,0
+1784164200494,288,/css/latofonts.css-5,200,OK,Thread Group 1-1,text,true,,1300,593,1,1,https://www.demoblaze.com/css/latofonts.css,288,0,0
+1784164200783,339,/nexus1.jpg-10,200,OK,Thread Group 1-1,bin,true,,34140,632,1,1,https://www.demoblaze.com/nexus1.jpg,335,0,0
+1784164201123,324,/Samsung1.jpg-9,200,OK,Thread Group 1-1,bin,true,,27679,634,1,1,https://www.demoblaze.com/Samsung1.jpg,321,0,0
+1784164201447,393,/node_modules/video.js/dist/video.min.js-12,200,OK,Thread Group 1-1,text,true,,160523,601,1,1,https://www.demoblaze.com/node_modules/video.js/dist/video.min.js,327,0,0
+1784164201842,90,/iphone1.jpg-11,200,OK,Thread Group 1-1,bin,true,,34899,633,1,1,https://www.demoblaze.com/iphone1.jpg,75,0,0
+1784164201933,329,/node_modules/videojs-contrib-hls/dist/videojs-contrib-hls.min.js-13,200,OK,Thread Group 1-1,text,true,,72506,626,1,1,https://www.demoblaze.com/node_modules/videojs-contrib-hls/dist/videojs-contrib-hls.min.js,322,0,0
+1784164202262,301,/node_modules/tether/dist/js/tether.min.js-14,200,OK,Thread Group 1-1,text,true,,9093,603,1,1,https://www.demoblaze.com/node_modules/tether/dist/js/tether.min.js,300,0,0
+1784164202564,325,/blazemeter-favicon-512x512.png-16,200,OK,Thread Group 1-1,bin,true,,57176,652,1,1,https://www.demoblaze.com/blazemeter-favicon-512x512.png,321,0,0
+1784164202889,695,/css/fonts/Lato-Regular.woff2-15,200,OK,Thread Group 1-1,text,true,,182995,627,1,1,https://www.demoblaze.com/css/fonts/Lato-Regular.woff2,636,0,0
+1784164203584,272,/node_modules/bootstrap/dist/js/bootstrap.min.js-18,200,OK,Thread Group 1-1,text,true,,15258,609,1,1,https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js,271,0,0
+1784164203857,305,/js/index.js-19,200,OK,Thread Group 1-1,text,true,,2808,573,1,1,https://www.demoblaze.com/js/index.js,305,0,0
+1784164204163,637,/config.json-20,200,OK,Thread Group 1-1,text,true,,549,646,1,1,https://www.demoblaze.com/config.json,636,0,0
+1784164204801,490,/entries-21,200,OK,Thread Group 1-1,text,true,,1513,588,1,1,https://api.demoblaze.com/entries,490,0,154
+1784164205293,209,/index.m3u8-22,206,Partial Content,Thread Group 1-1,text,true,,1264,581,1,1,https://hls.demoblaze.com/index.m3u8,209,0,154
+1784164205503,430,/imgs/galaxy_s6.jpg-23,200,OK,Thread Group 1-1,bin,true,,107733,640,1,1,https://www.demoblaze.com/imgs/galaxy_s6.jpg,419,0,0
+1784164205934,370,/imgs/iphone_6.jpg-26,200,OK,Thread Group 1-1,bin,true,,201243,639,1,1,https://www.demoblaze.com/imgs/iphone_6.jpg,309,0,0
+1784164206305,380,/imgs/HTC_M9.jpg-27,200,OK,Thread Group 1-1,bin,true,,97234,637,1,1,https://www.demoblaze.com/imgs/HTC_M9.jpg,368,0,0
+1784164206686,345,/imgs/Nexus_6.jpg-25,200,OK,Thread Group 1-1,bin,true,,232097,638,1,1,https://www.demoblaze.com/imgs/Nexus_6.jpg,283,0,0
+1784164207031,470,/imgs/Lumia_1520.jpg-24,200,OK,Thread Group 1-1,bin,true,,145514,641,1,1,https://www.demoblaze.com/imgs/Lumia_1520.jpg,436,0,0
+1784164207502,647,/imgs/xperia_z5.jpg-28,200,OK,Thread Group 1-1,bin,true,,143968,640,1,1,https://www.demoblaze.com/imgs/xperia_z5.jpg,622,0,0
+1784164208150,59,/about_demo_hls_2M.m3u8-29,206,Partial Content,Thread Group 1-1,text,true,,5851,590,1,1,https://hls.demoblaze.com/about_demo_hls_2M.m3u8,59,0,0
+1784164208210,449,/imgs/sony_vaio_5.jpg-30,200,OK,Thread Group 1-1,bin,true,,90771,642,1,1,https://www.demoblaze.com/imgs/sony_vaio_5.jpg,441,0,0
+1784164208660,301,/blazemeter-favicon-32x32.png-31,200,OK,Thread Group 1-1,bin,true,,1960,650,1,1,https://www.demoblaze.com/blazemeter-favicon-32x32.png,301,0,0
+1784164208961,478,/entries-32,200,OK,Thread Group 1-1,text,true,,1550,588,1,1,https://api.demoblaze.com/entries,478,0,0
+1784164209442,9268,TC_2,200,"Number of samples in transaction : 30, number of failing samples : 0",Thread Group 1-1,,true,,1554132,18870,1,1,null,0,14,0
+1784164209442,335,/login-38,200,OK,Thread Group 1-1,text,true,,585,690,1,1,https://api.demoblaze.com/login,335,0,0
+1784164209777,297,/index.html-41,200,OK,Thread Group 1-1,text,true,,4939,783,1,1,https://www.demoblaze.com/index.html,296,0,0
+1784164210074,333,/node_modules/bootstrap/dist/css/bootstrap.min.css-42,200,OK,Thread Group 1-1,text,true,,28822,625,1,1,https://www.demoblaze.com/node_modules/bootstrap/dist/css/bootstrap.min.css,329,0,0
+1784164210408,302,/node_modules/video.js/dist/video-js.min.css-43,200,OK,Thread Group 1-1,text,true,,12343,619,1,1,https://www.demoblaze.com/node_modules/video.js/dist/video-js.min.css,301,0,0
+1784164210710,330,/css/latostyle.css-45,200,OK,Thread Group 1-1,text,true,,938,593,1,1,https://www.demoblaze.com/css/latostyle.css,330,0,0
+1784164211041,81,/css/latofonts.css-44,200,OK,Thread Group 1-1,text,true,,1419,593,1,1,https://www.demoblaze.com/css/latofonts.css,80,0,0
+1784164211123,300,/imgs/front.jpg-47,200,OK,Thread Group 1-1,bin,true,,24949,636,1,1,https://www.demoblaze.com/imgs/front.jpg,299,0,0
+1784164211424,307,/node_modules/jquery/dist/jquery.min.js-46,200,OK,Thread Group 1-1,text,true,,35944,600,1,1,https://www.demoblaze.com/node_modules/jquery/dist/jquery.min.js,294,0,0
+1784164211731,289,/Samsung1.jpg-48,200,OK,Thread Group 1-1,bin,true,,27679,634,1,1,https://www.demoblaze.com/Samsung1.jpg,282,0,0
+1784164212020,308,/blazemeter-favicon-512x512.png-51,200,OK,Thread Group 1-1,bin,true,,57176,652,1,1,https://www.demoblaze.com/blazemeter-favicon-512x512.png,301,0,0
+1784164212329,78,/iphone1.jpg-50,200,OK,Thread Group 1-1,bin,true,,34899,633,1,1,https://www.demoblaze.com/iphone1.jpg,69,0,0
+1784164212407,410,/node_modules/video.js/dist/video.min.js-52,200,OK,Thread Group 1-1,text,true,,160162,601,1,1,https://www.demoblaze.com/node_modules/video.js/dist/video.min.js,391,0,0
+1784164212818,85,/nexus1.jpg-49,200,OK,Thread Group 1-1,bin,true,,34140,632,1,1,https://www.demoblaze.com/nexus1.jpg,82,0,0
+1784164212903,296,/node_modules/videojs-contrib-hls/dist/videojs-contrib-hls.min.js-53,200,OK,Thread Group 1-1,text,true,,72865,626,1,1,https://www.demoblaze.com/node_modules/videojs-contrib-hls/dist/videojs-contrib-hls.min.js,278,0,0
+1784164213199,302,/node_modules/bootstrap/dist/js/bootstrap.min.js-55,200,OK,Thread Group 1-1,text,true,,15413,609,1,1,https://www.demoblaze.com/node_modules/bootstrap/dist/js/bootstrap.min.js,287,0,0
+1784164213502,282,/node_modules/tether/dist/js/tether.min.js-54,200,OK,Thread Group 1-1,text,true,,9297,603,1,1,https://www.demoblaze.com/node_modules/tether/dist/js/tether.min.js,277,0,0
+1784164213784,90,/js/index.js-56,200,OK,Thread Group 1-1,text,true,,2800,573,1,1,https://www.demoblaze.com/js/index.js,81,0,0
+1784164213874,302,/config.json-57,200,OK,Thread Group 1-1,text,true,,571,646,1,1,https://www.demoblaze.com/config.json,302,0,0
+1784164214176,884,/blazemeter-favicon-32x32.png-58,200,OK,Thread Group 1-1,bin,true,,1960,650,1,1,https://www.demoblaze.com/blazemeter-favicon-32x32.png,884,0,0
+1784164215061,306,/check-59,200,OK,Thread Group 1-1,text,true,,449,542,1,1,https://api.demoblaze.com/check,306,0,0
+1784164215368,330,/entries-60,200,OK,Thread Group 1-1,text,true,,1663,588,1,1,https://api.demoblaze.com/entries,330,0,0
+1784164215699,109,/imgs/Lumia_1520.jpg-63,200,OK,Thread Group 1-1,bin,true,,145514,641,1,1,https://www.demoblaze.com/imgs/Lumia_1520.jpg,78,0,0
+1784164215808,352,/check-61,200,OK,Thread Group 1-1,text,true,,707,675,1,1,https://api.demoblaze.com/check,352,0,0
+1784164216161,101,/imgs/iphone_6.jpg-65,200,OK,Thread Group 1-1,bin,true,,201243,639,1,1,https://www.demoblaze.com/imgs/iphone_6.jpg,78,0,0
+1784164216262,388,/imgs/galaxy_s6.jpg-62,200,OK,Thread Group 1-1,bin,true,,107733,640,1,1,https://www.demoblaze.com/imgs/galaxy_s6.jpg,376,0,0
+1784164216651,92,/imgs/xperia_z5.jpg-66,200,OK,Thread Group 1-1,bin,true,,143968,640,1,1,https://www.demoblaze.com/imgs/xperia_z5.jpg,72,0,0
+1784164216744,314,/imgs/Nexus_6.jpg-64,200,OK,Thread Group 1-1,bin,true,,232097,638,1,1,https://www.demoblaze.com/imgs/Nexus_6.jpg,277,0,0
+1784164217058,723,/imgs/HTC_M9.jpg-67,200,OK,Thread Group 1-1,bin,true,,97234,637,1,1,https://www.demoblaze.com/imgs/HTC_M9.jpg,703,0,0
+1784164217782,641,/imgs/sony_vaio_5.jpg-69,200,OK,Thread Group 1-1,bin,true,,90771,642,1,1,https://www.demoblaze.com/imgs/sony_vaio_5.jpg,618,0,0
+1784164218424,301,/about_demo_hls_1M.m3u8-68,206,Partial Content,Thread Group 1-1,text,true,,5852,590,1,1,https://hls.demoblaze.com/about_demo_hls_1M.m3u8,298,0,0
+1784164218727,474,TC_3,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,1515,588,1,1,null,0,2,0
+1784164218728,474,/entries-72,200,OK,Thread Group 1-1,text,true,,1515,588,1,1,https://api.demoblaze.com/entries,474,0,0
