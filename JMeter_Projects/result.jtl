@@ -1,0 +1,9 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784216568195,1470,TC_01_launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,4761,120,1,1,null,0,1660,961
+1784216568330,1470,find/-75,200,OK,Thread Group 1-1,text,true,,4761,120,1,1,https://www.blazedemo.com/,1468,0,961
+1784216571327,553,TC_02_find,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2310,854,1,1,null,0,203,0
+1784216571328,553,find/reserve.php-87,200,OK,Thread Group 1-1,text,true,,2310,854,1,1,https://www.blazedemo.com/reserve.php,551,0,0
+1784216572083,712,TC_03_Choose,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2565,897,1,1,null,0,2,0
+1784216572084,712,find/purchase.php-88,200,OK,Thread Group 1-1,text,true,,2565,897,1,1,https://www.blazedemo.com/purchase.php,677,0,0
+1784216572797,677,TC_04_purchase,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2366,1024,1,1,null,0,3,0
+1784216572798,677,find/confirmation.php-98,200,OK,Thread Group 1-1,text,true,,2366,1024,1,1,https://www.blazedemo.com/confirmation.php,674,0,0
